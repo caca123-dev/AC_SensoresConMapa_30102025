@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Tarea_Mapa_Sensor</string>
+    <string name="google_maps_key">AIzaSyDiHCfCjzf-C8A8ZaYPknAQEoJ_WYTxhhk</string>
+    <string name="marker_title_static">Santa Cruz</string>
+    <string name="marker_title_moving">En movimiento</string>
+    <string name="accelerometer_label_x">X:</string>
+    <string name="accelerometer_label_y">Y:</string>
+    <string name="accelerometer_label_z">Z:</string>
+</resources>
